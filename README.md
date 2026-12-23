@@ -12,7 +12,7 @@ Und han deswege welle danke sege, für alles wo du mir gisch: nebst de ziit, em 
 
 Wenn das mit euis nöd funktioniere set, ich chan eifach eis sege: dass das glaub die beschte paar wuche gsi sind woni sit sehr langer ziit gha han und ich dank der inständig defür. Danke, dass dus gsi bisch.
 
-Aber s isch mer deswege au glich, wenn amigs biz en schroffere umgangston herrscht, wemmer halt mal es argument hend oder wenn öpper grad enttüscht isch. Ich wotts berichtige. Wil nur scho s nappe oder dich so umarme, git mer d chraft zum defür witer mache. Und ich wür mich verdammt freue, wenn ich no es paar vo denne erlebnis als erinnerig ha def. Du bischs wert.
+Aber mis ziel isch klar, dass es funktioniere set und s isch mer deswege au glich, wenn amigs biz en schroffere umgangston herrscht, wemmer halt mal es argument hend oder wenn öpper grad enttüscht isch. Ich wotts berichtige. Wil nur scho s nappe oder dich so umarme, git mer d chraft zum defür witer mache. Und ich wür mich verdammt freue, wenn ich no es paar vo denne erlebnis als erinnerig ha def. Du bischs wert.
 
 Joa jedefalls:
 Ich nimm nöd ah, dass mer ziit ha werded zum gschenk ustuusche - zumindest nöd hüt.
