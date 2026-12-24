@@ -21,6 +21,6 @@ Aber falls du doch no es chlises gschenk willsch: Ich han ghört physiologie rep
 
 Wenns findsch, eifach eis chlises wort zudem: Ich zeig das zum erste mal öpperem und s isch mer au recht unagnehm. Aber ich glaub du hesch nach dere ganze ziit au en lacher verdient und ich vertrau der das ah. Eifach... bhalts bitte nur für dich. Ich wür glaub in grund und bode versinke, wenn das füre chämt.
 
-Falls du willsch, die erst minute wird de part wo glaub am... luschtigste wird. De ander teil luegi gern mit und erchlär au no biz.
+ich glaub die erst minute isch die spannendst und die luschtigst. Ich wür de rescht gern mit dier luege.
 
 Viel spass und merry christmas! Ich hoff, de hütig tag wird en erfolg! Gnüss es mit dinere fam und falls nöd, vergiss nöd: Nechst jahr hesch fix nachtdienst.
